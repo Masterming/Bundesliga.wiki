@@ -1,2 +1,2 @@
-![Klassendiagramm](https://user-images.githubusercontent.com/25342021/99509376-fa337e80-2985-11eb-9879-b911c6b0f21f.jpg)
+![Klassendiagramm](https://user-images.githubusercontent.com/25342021/99509513-22bb7880-2986-11eb-82d3-e3d726f69a14.png)
 ![ERModel](https://user-images.githubusercontent.com/25342021/99509129-af196b80-2985-11eb-8776-e20a2122cd05.png)

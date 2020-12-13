@@ -1,16 +1,16 @@
-# Anwendung:
+## Anwendung:
 * Verwaltung von Bundesligavereinen und -spielern
 * Abbildung der Interaktionen zwischen Vereinen untereinander
 * Übersicht der Spiele zwischen Vereinen
 * Spielbetrieb bearbeitenauf drei Ligen
 * (_Simulationsmodus_)
 
-# Code:
+## Code:
 * OOD-Klassen- und Paketdiagramm erstellen und beschreiben
 * Fat-Client-Applikation als 3-Schichten Architektur aufzubauen
 * Persistenzschicht mit Data Access Objects
 * objektrelationale Mapping auf eine relationale Datenbank
 
-# Umgebung
+## Umgebung
 * Java mit Netbeans
 * integrierte JavaDB

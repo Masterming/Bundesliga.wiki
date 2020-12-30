@@ -13,5 +13,5 @@
 
 ### Umgebung
 * Java mit Netbeans
-* integrierte JavaDB#
+* integrierte JavaDB
 * ORM mit Hibernate nach JPA

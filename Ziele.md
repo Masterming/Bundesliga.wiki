@@ -12,6 +12,7 @@
 * objektrelationale Mapping auf eine relationale Datenbank
 
 ### Umgebung
-* Java mit Netbeans
-* integrierte JavaDB
-* ORM mit Hibernate nach JPA
+* Java 11.0.9
+* Netbeans 12.0
+* Apache Derby 10.14.2.0
+* Hibernate 5.4.25

@@ -13,6 +13,6 @@
 
 ### Umgebung
 * Java 11.0.9
-* Netbeans 12.0
+* Apache Netbeans 12.0
 * Apache Derby 10.14.2.0
 * Hibernate 5.4.25
